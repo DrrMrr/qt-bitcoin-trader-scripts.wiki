@@ -1,8 +1,8 @@
-Included trading pairs
+**Included trading pairs**
 
 Current scripts are for buying and selling Ethereums in Bitcoin (ETHBTC). If you want to use it as something like BTCLTC trader, Then change first all BTC strings to XXX, then ETH to BTC and then XXX to LTC. Do this in all scripts.
 
-Create new scripts in QT Bitcoin trader
+**Create new scripts in QT Bitcoin trader**
 
 Open four new scripts in your QT Bitcoin Trader and name them
 
@@ -17,11 +17,11 @@ Copy script files into QT Bitcoin Trader
 
 Copy script files that end with .js in the proper script of QT Bitcoin Trader.
 
-Set variables and log files path
+**Set variables and log files path**
 
 Set Variables path in script Trader and TraderMain to your path where all Variables and log files will be saved.
 
-Setting the variables
+**Setting the variables**
 
 feeMaker.txt
 
@@ -89,7 +89,7 @@ stepBetweenOrders.txt
 overlap stroke rates, calculating the depth of the table buy orders.  For example, in a first step, the price 10BTC percentage of overlap of 20% means that the table will be set in the range // 8-10BTC.
 
 
-Log files
+**Log files**
 
 At start, log files will be created:
 
@@ -103,6 +103,6 @@ _logLastETHbalance.txt
 
 Log files can be deleted before start or when all scripts are stopped.
 
-Starting the scripts
+**Starting the scripts**
 
 Start the script named "TraderMainRestart". This script stops and runs everything.
