@@ -7,10 +7,10 @@ Current scripts are for buying and selling Ethereums in Bitcoin (ETHBTC). If you
 Open four new scripts in your QT Bitcoin Trader and name them
 
 
-Trader
-TraderMain
-TraderMainRestart
-TraderValues
+- Trader
+- TraderMain
+- TraderMainRestart
+- TraderValues
 
 
 Copy script files into QT Bitcoin Trader
