@@ -13,7 +13,7 @@ Open four new scripts in your QT Bitcoin Trader and name them
 - TraderValues
 
 
-Copy script files into QT Bitcoin Trader
+**Copy script files into QT Bitcoin Trader**
 
 Copy script files that end with .js in the proper script of QT Bitcoin Trader.
 
