@@ -94,11 +94,11 @@ overlap stroke rates, calculating the depth of the table buy orders.  For exampl
 At start, log files will be created:
 
 
-bidPrice.txt
-fileLoggerTrader.txt
-lastSale.txt
-qtLastBTCbalance.log
-lastETHbalance.txt
+* bidPrice.txt
+* fileLoggerTrader.txt
+* lastSale.txt
+* qtLastBTCbalance.log
+* lastETHbalance.txt
 
 
 Log files can be deleted before start or when all scripts are stopped.
