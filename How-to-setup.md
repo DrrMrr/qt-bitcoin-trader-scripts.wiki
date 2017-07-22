@@ -84,7 +84,7 @@ this value is in percentage and it defines, if price goes up, when all the bids 
 
 _resetBidsEnabled.txt_
 
-if this variabled is set to true, then all bids will be reset and new bids will be generated, when condition in resetPrice.txt will reached.
+if this variabled is set to true, then all bids will be reset and new bids will be generated, when condition in resetPrice.txt will be reached.
 
 
 _StepBetweenOrders.txt_
