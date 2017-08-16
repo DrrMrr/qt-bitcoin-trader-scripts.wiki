@@ -11,7 +11,7 @@ Open four new scripts in your QT Bitcoin Trader and name them
 - TraderMain
 - TraderMainRestart
 - TraderValues
-
+- TraderLastBuy
 
 **Copy script files into QT Bitcoin Trader**
 
